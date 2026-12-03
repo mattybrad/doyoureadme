@@ -2769,6 +2769,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -3712,6 +3811,84 @@
 		(color 0 0 0 0)
 		(uuid "ebae4186-367a-49ed-b20f-d8c9db6db087")
 	)
+	(no_connect
+		(at 154.305 30.48)
+		(uuid "0e5ffc59-66d8-4813-bb0c-e58fea10fd4c")
+	)
+	(no_connect
+		(at 177.165 91.44)
+		(uuid "0f6da308-b51a-46d2-8dc5-7cafbd0b19a4")
+	)
+	(no_connect
+		(at 177.165 45.72)
+		(uuid "15b16424-523d-48ab-b601-406248388338")
+	)
+	(no_connect
+		(at 177.165 63.5)
+		(uuid "34317c54-b9ab-4bb6-b5c9-746b9e772407")
+	)
+	(no_connect
+		(at 177.165 93.98)
+		(uuid "486b76ee-af39-49cf-88bd-559654fb182b")
+	)
+	(no_connect
+		(at 126.365 53.34)
+		(uuid "5142b46b-2c6a-4e47-b172-c83207354b6a")
+	)
+	(no_connect
+		(at 177.165 48.26)
+		(uuid "7a265f4e-976c-401e-9c7b-33ede7aa2718")
+	)
+	(no_connect
+		(at 177.165 53.34)
+		(uuid "8b9a9cc6-287e-405b-a0ee-607a3c19bbce")
+	)
+	(no_connect
+		(at 177.165 88.9)
+		(uuid "9857df59-ea6d-4902-8626-f12edc448d64")
+	)
+	(no_connect
+		(at 177.165 43.18)
+		(uuid "9a071c28-d418-4ed6-99dc-9e5ffa00a377")
+	)
+	(no_connect
+		(at 177.165 55.88)
+		(uuid "a0569487-ad2e-4d52-8e61-9f0a7b537fef")
+	)
+	(no_connect
+		(at 177.165 60.96)
+		(uuid "a6db0b2f-ce3e-47dd-b346-eaa205593efe")
+	)
+	(no_connect
+		(at 126.365 76.2)
+		(uuid "aafe0bd4-3b30-4dc8-8774-0dd4821ced02")
+	)
+	(no_connect
+		(at 126.365 73.66)
+		(uuid "d17558b0-e605-44f7-b319-0f0dd23f5177")
+	)
+	(no_connect
+		(at 126.365 48.26)
+		(uuid "d7417171-eddf-4baf-8903-93ce1b3cd62f")
+	)
+	(no_connect
+		(at 126.365 93.98)
+		(uuid "daafe86a-8475-42cb-98b3-725e3ddd16d8")
+	)
+	(no_connect
+		(at 126.365 78.74)
+		(uuid "f1bddcc3-48ff-490e-8f9e-1b1961a67fdb")
+	)
+	(wire
+		(pts
+			(xy 144.78 30.48) (xy 144.78 24.765)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "082f6881-510f-4217-a0c5-fec070bbd6a2")
+	)
 	(wire
 		(pts
 			(xy 62.23 120.65) (xy 51.435 120.65)
@@ -4044,6 +4221,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.225 30.48) (xy 144.78 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aad0ddb7-5855-4411-a392-7afecc5ce317")
+	)
+	(wire
+		(pts
 			(xy 64.135 36.83) (xy 64.135 45.72)
 		)
 		(stroke
@@ -4141,6 +4328,16 @@
 			(type default)
 		)
 		(uuid "d8fd89a9-e80c-4340-ab1c-70967623413b")
+	)
+	(wire
+		(pts
+			(xy 151.765 24.765) (xy 151.765 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcc969d4-483e-4f01-a076-daa13e8e7ecf")
 	)
 	(wire
 		(pts
@@ -6578,40 +6775,41 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 149.225 30.48 0)
+		(lib_id "Mechanical:MountingHole")
+		(at 95.25 26.035 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "90b65e75-3113-4f24-a15a-7ae15b5ad2a9")
-		(property "Reference" "#PWR067"
-			(at 149.225 34.29 0)
-			(hide yes)
+		(uuid "89dfc201-9d25-4804-aa2a-a5cf9072fa6c")
+		(property "Reference" "H1"
+			(at 97.79 24.8228 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+12V"
-			(at 149.225 26.9781 0)
+		(property "Value" "M3"
+			(at 97.79 27.2471 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 149.225 30.48 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 95.25 26.035 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6622,7 +6820,82 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.225 30.48 0)
+			(at 95.25 26.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 95.25 26.035 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "dyrm_transmit_00"
+				(path "/eab1acab-1fc0-447d-b7c7-8c440b51ed2f"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 144.78 24.765 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "90b65e75-3113-4f24-a15a-7ae15b5ad2a9")
+		(property "Reference" "#PWR067"
+			(at 144.78 28.575 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 144.78 21.2631 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 24.765 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 24.765 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6633,7 +6906,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 149.225 30.48 0)
+			(at 144.78 24.765 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7571,6 +7844,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 151.765 24.765 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d3575efb-2b25-4421-b91a-9216ad27de5d")
+		(property "Reference" "#PWR018"
+			(at 151.765 28.575 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 151.638 21.336 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.765 24.765 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.765 24.765 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 151.765 24.765 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1cf798b3-9647-4c91-8602-95e84b3c02b8")
+		)
+		(instances
+			(project "dyrm_transmit_00"
+				(path "/eab1acab-1fc0-447d-b7c7-8c440b51ed2f"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MCU_Module:Electrosmith_Daisy_Seed_Rev4")
 		(at 151.765 68.58 0)
 		(unit 1)
@@ -7604,7 +7954,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Module:Electrosmith_Daisy_Seed"
+		(property "Footprint" "doyoureadme:Electrosmith_Daisy_Seed_breakouts"
 			(at 170.815 104.14 0)
 			(hide yes)
 			(show_name no)

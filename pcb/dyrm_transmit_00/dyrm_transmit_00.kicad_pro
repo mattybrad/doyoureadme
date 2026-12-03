@@ -116,7 +116,7 @@
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
         "silk_over_copper": "warning",
-        "silk_overlap": "warning",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
@@ -655,7 +655,7 @@
         "uuid": "48ad9a92-b032-43ed-a682-42384ecd0ce2"
       }
     ],
-    "used_designators": "R1-70,#FLG1-2,J1-3,J16,#PWR1-17,#PWR64-78,D1-64,A1,U1-9,C1-3,SW1-4",
+    "used_designators": "R1-70,#FLG1-2,J1-3,J16,#PWR1-18,#PWR64-78,D1-64,A1,U1-9,C1-3,SW1-4,H1",
     "variants": []
   },
   "sheets": [

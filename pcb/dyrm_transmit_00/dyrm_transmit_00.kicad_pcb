@@ -96,7 +96,7 @@
 		(property "Reference" "D5"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "3138d1eb-9efe-4743-8d74-519758dfa488")
+			(uuid "8cd04dc6-f955-4f31-9d21-80e72a554186")
 			(effects
 				(font
 					(size 1 1)
@@ -107,7 +107,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "efc755cc-7498-44e4-8b60-f1bcbf0ddbb8")
+			(uuid "7fd513e9-9866-4fd8-8fbf-f96c61350f86")
 			(effects
 				(font
 					(size 1 1)
@@ -119,7 +119,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b983883a-e456-45ef-8ef3-183b35777f76")
+			(uuid "c6dbb99a-e226-4fde-89b8-c6c8d636cfc0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -130,7 +130,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "02a9973f-700f-4095-92e1-534b4dbc7a43")
+			(uuid "79bed69e-6205-4264-b56a-324ba129a881")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -330,7 +330,7 @@
 		(property "Reference" "D12"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "9d19e603-57fb-4505-b20a-b291d7161041")
+			(uuid "65307488-7ec8-435b-9e53-f99df08c75ae")
 			(effects
 				(font
 					(size 1 1)
@@ -341,7 +341,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "cf8e38a8-847d-4d46-9171-91fcec4874fd")
+			(uuid "ae5238ed-1d55-4777-9998-e9b307fda6c7")
 			(effects
 				(font
 					(size 1 1)
@@ -353,7 +353,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ad4e09b4-6856-4b24-8ca7-96264342e5d5")
+			(uuid "ababd499-cfb0-414d-ba40-320c3760cf53")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -364,7 +364,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d8f4ece4-6e8f-4239-9ad9-331d3b417096")
+			(uuid "dfbf8550-1224-4cee-b977-fa4382427459")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -564,7 +564,7 @@
 		(property "Reference" "D14"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "b91fc617-9b56-43db-9a7c-9786ba8d2bd6")
+			(uuid "209f8bdf-52dd-4154-b4fe-06dce1785b84")
 			(effects
 				(font
 					(size 1 1)
@@ -575,7 +575,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "b5a38c83-28cb-4f0d-9001-52c45811beb7")
+			(uuid "d4ffbfa7-78e9-4811-bc69-0ae029ac7821")
 			(effects
 				(font
 					(size 1 1)
@@ -587,7 +587,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "31651254-0ab9-4469-9a6e-164b84378fea")
+			(uuid "0e727d78-9e96-479c-9f01-f22e1a1835f9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -598,7 +598,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "35ba8e27-3527-4192-9a03-d8160bc6f158")
+			(uuid "bd8c66e2-b00f-4dc0-9f38-3d711d887d12")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -798,7 +798,7 @@
 		(property "Reference" "D13"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "a7786da0-5b95-4ad7-890d-6c721c1cff94")
+			(uuid "92013e33-37ad-46d0-afb2-8a1fd8a8b51e")
 			(effects
 				(font
 					(size 1 1)
@@ -809,7 +809,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "2f5161c6-f3e5-436d-869a-68d4b1b55836")
+			(uuid "9285e2e4-31f5-49f3-8965-83fa731e01b6")
 			(effects
 				(font
 					(size 1 1)
@@ -821,7 +821,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "64a80273-52e9-4d10-acf2-e93ec30ff21c")
+			(uuid "1813ac0b-ded3-467d-840d-749d5a253927")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -832,7 +832,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a7c060d2-cdc6-44c9-8d67-c48ba6c510c9")
+			(uuid "36b996f4-c4b5-46d5-87fa-e94d57bc9da6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1032,7 +1032,7 @@
 		(property "Reference" "SW2"
 			(at 3.25 -2 0)
 			(layer "F.SilkS")
-			(uuid "dd2b368f-c45f-4e42-8510-b3eaf3750088")
+			(uuid "a6b7103c-b91a-455b-a361-64e90f3289d9")
 			(effects
 				(font
 					(size 1 1)
@@ -1043,7 +1043,7 @@
 		(property "Value" "SW_Push"
 			(at 3.75 6.7 0)
 			(layer "F.Fab")
-			(uuid "d3c8c929-ee60-48aa-b381-acdda2a5f8ea")
+			(uuid "138e50a0-3336-446e-8968-9ae5271c20ac")
 			(effects
 				(font
 					(size 1 1)
@@ -1056,7 +1056,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1dea77ac-0f43-4dda-aa08-348fcd904aed")
+			(uuid "e8ec6200-1a58-47b6-b722-f3032d408c08")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1069,7 +1069,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3dfbda6c-daae-4f93-8db8-0e6ae6a2386c")
+			(uuid "15da7d05-5593-4908-839f-55d1653c9f1e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1386,7 +1386,7 @@
 		(property "Reference" "D7"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "03efc911-021d-4138-88ae-b4d7d2bcda26")
+			(uuid "1647e0b5-0c3c-4ff1-be87-4f82972a34e7")
 			(effects
 				(font
 					(size 1 1)
@@ -1397,7 +1397,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "cfa5eabc-9cf3-4944-9a58-0dfc57a304e2")
+			(uuid "5bd434c0-19c7-48bb-9dd1-7ab9705b7233")
 			(effects
 				(font
 					(size 1 1)
@@ -1409,7 +1409,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "30013a63-4a2b-4f80-9039-0ef48b6ab096")
+			(uuid "f1027145-e7da-4e9b-be1a-3e974147beb2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1420,7 +1420,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "46f2953c-65cc-4e11-b631-6513340d9fbb")
+			(uuid "420ec0af-b890-4903-9499-bd9b4dc60d4c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1620,7 +1620,7 @@
 		(property "Reference" "SW1"
 			(at 3.25 -2 0)
 			(layer "F.SilkS")
-			(uuid "8f6bbe6c-68f1-4655-8ea7-114a6bdc3dfa")
+			(uuid "1f8df1af-83af-4a2f-835e-639a13453b6c")
 			(effects
 				(font
 					(size 1 1)
@@ -1631,7 +1631,7 @@
 		(property "Value" "SW_Push"
 			(at 3.75 6.7 0)
 			(layer "F.Fab")
-			(uuid "f3b5aa75-9dc1-4ba7-bc52-9ca537a3167f")
+			(uuid "d7247c33-76c3-4c25-8903-499686d30bad")
 			(effects
 				(font
 					(size 1 1)
@@ -1644,7 +1644,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7d8fb492-2373-4b98-b269-33b37d37a7a9")
+			(uuid "04cd14d7-84d0-422d-86db-592793e1978c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1657,7 +1657,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e2ec194c-7b48-4e58-aaf4-9bd45cad7593")
+			(uuid "bae2dbaa-9f0c-4c4d-beb7-d1ee38161822")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1974,7 +1974,7 @@
 		(property "Reference" "D4"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "6b1b789f-bd1b-4ba4-8481-55a3c61f33b6")
+			(uuid "732dac03-979d-4c0b-af75-4b304b28665e")
 			(effects
 				(font
 					(size 1 1)
@@ -1985,7 +1985,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "5599c26d-5fd2-4cef-9741-7faf15df7524")
+			(uuid "bf4a6616-c08c-4c43-b3d5-9684bc32b46e")
 			(effects
 				(font
 					(size 1 1)
@@ -1997,7 +1997,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ace84ea6-d508-4b79-9e89-51cce13560bf")
+			(uuid "ee397825-a6ac-41e2-ac58-ed6d6e235ec6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2008,7 +2008,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "49e1442e-b449-4fe6-8f98-357310a7155e")
+			(uuid "4bc77a9b-18be-4c47-87c4-d455e2c5bee6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2208,7 +2208,7 @@
 		(property "Reference" "D9"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "2658a264-2829-4b6e-8435-ef84c80f60fa")
+			(uuid "eac6e0e1-2340-4783-8521-feaac7ce94c1")
 			(effects
 				(font
 					(size 1 1)
@@ -2219,7 +2219,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "433c68b6-fa4c-41c7-b6a2-32d3577f26e0")
+			(uuid "585139b9-78fb-49cd-a705-749dac3668cb")
 			(effects
 				(font
 					(size 1 1)
@@ -2231,7 +2231,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fbc80871-2a44-4ada-8912-500bf5ba440d")
+			(uuid "87c53648-250f-45e9-bd8f-4fe5502b0b53")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2242,7 +2242,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b0fbaba9-4324-4b07-a069-7b2df04bda1c")
+			(uuid "92da3399-3c94-498b-9742-c5548c0d137b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2436,13 +2436,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "2ef53b7c-8beb-4656-a314-12b5d95a3374")
-		(at -76.19 66 180)
+		(at -76.19 67 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R5"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "dd5bd8cd-3e26-4981-ada9-234e059efeed")
+			(uuid "b6bcb990-9a12-43f6-85a5-1837f4196c8b")
 			(effects
 				(font
 					(size 1 1)
@@ -2453,7 +2453,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "dfe5e460-9c2b-4dc6-a29a-b88ad68bec76")
+			(uuid "b6cf7aa5-f482-49f3-bbd0-81d09616683c")
 			(effects
 				(font
 					(size 1 1)
@@ -2465,7 +2465,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "55a2a075-6484-486d-940f-9d739db79aa9")
+			(uuid "80527720-5e3f-4b7c-88c2-4e2829d9b14d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2476,7 +2476,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d228da43-b255-4c2a-b323-b64d8dedb905")
+			(uuid "bd45d7ee-5e79-4b28-ac9e-59aabed218a9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2641,10 +2641,10 @@
 			)
 		)
 	)
-	(footprint "Module:Electrosmith_Daisy_Seed"
+	(footprint "doyoureadme:Electrosmith_Daisy_Seed_breakouts"
 		(layer "F.Cu")
 		(uuid "2f88be65-ecbd-4d94-b382-5a6db644e6f7")
-		(at -58.24 52.44)
+		(at -56 53.3)
 		(descr "Embedded platform for audio applications. 96kHz / 24-bit audio hardware. 64MB of SDRAM for up to 10 minute long audio. ARM Cortex-M7 MCU, running at 480MHz. 31 total GPIO pins with configurable functionality. 12-bit Digital to Analog Converters (x2). SD card interfaces. PWM outputs. Serial Protocols for connecting external sensors and devices (SPI, UART, I2S, I2C). Dedicated VIN pin for power. Micro USB port, and additional USB pins for full OTG-support as host and device. https://static1.squarespace.com/static/58d03fdc1b10e3bf442567b8/t/6227e6236f02fb68d1577146/1646781988478/Daisy_Seed_datasheet_v1.0.3.pdf")
 		(tags "Electrosmith Daisy Seed Microcontroller Module ARM Cortex-M7 Audio Codec")
 		(property "Reference" "A1"
@@ -2659,7 +2659,7 @@
 			)
 		)
 		(property "Value" "Electrosmith_Daisy_Seed_Rev4"
-			(at 10.16 51 0)
+			(at 7.62 51 0)
 			(layer "F.Fab")
 			(uuid "5f4e11a2-819f-4195-9652-0b4adc4f983c")
 			(effects
@@ -2962,6 +2962,17 @@
 			)
 		)
 		(pad "1" thru_hole rect
+			(at -2.54 0)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-USB_ID-Pad1)_1")
+			(pinfunction "USB_ID_1")
+			(pintype "bidirectional+no_connect")
+			(uuid "2d789743-f81e-4858-90b7-9c07e123d472")
+		)
+		(pad "1" thru_hole rect
 			(at 0 0)
 			(size 1.7 1.7)
 			(drill 1.1)
@@ -2969,8 +2980,19 @@
 			(remove_unused_layers no)
 			(net "unconnected-(A1-USB_ID-Pad1)")
 			(pinfunction "USB_ID_1")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "0576e9d5-8bfc-45a1-9185-83b1d0a48b31")
+		)
+		(pad "2" thru_hole circle
+			(at -2.54 2.54)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-SD_DATA_3-Pad2)_1")
+			(pinfunction "SD_DATA_3_2")
+			(pintype "bidirectional+no_connect")
+			(uuid "d5208b07-b7a9-4baa-b85e-285ef2bae926")
 		)
 		(pad "2" thru_hole circle
 			(at 0 2.54)
@@ -2980,8 +3002,19 @@
 			(remove_unused_layers no)
 			(net "unconnected-(A1-SD_DATA_3-Pad2)")
 			(pinfunction "SD_DATA_3_2")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "759516ff-31a1-409c-8949-e82ef71b512c")
+		)
+		(pad "3" thru_hole circle
+			(at -2.54 5.08)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "IR_DATA")
+			(pinfunction "SD_DATA_2_3")
+			(pintype "bidirectional")
+			(uuid "acfd10db-b2cb-4075-b4d3-801335f4116a")
 		)
 		(pad "3" thru_hole circle
 			(at 0 5.08)
@@ -2995,6 +3028,17 @@
 			(uuid "d1616fce-159e-45c4-a59e-84cf7f0d6cf3")
 		)
 		(pad "4" thru_hole circle
+			(at -2.54 7.62)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "IR_LATCH")
+			(pinfunction "SD_DATA_1_4")
+			(pintype "bidirectional")
+			(uuid "8c3711ae-d4a9-49c4-9b00-c7b2c835fedb")
+		)
+		(pad "4" thru_hole circle
 			(at 0 7.62)
 			(size 1.7 1.7)
 			(drill 1.1)
@@ -3004,6 +3048,17 @@
 			(pinfunction "SD_DATA_1_4")
 			(pintype "bidirectional")
 			(uuid "ec3e1216-4278-4019-bd85-a816fe65b1c0")
+		)
+		(pad "5" thru_hole circle
+			(at -2.54 10.16)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "IR_CLOCK")
+			(pinfunction "SD_DATA_0_5")
+			(pintype "bidirectional")
+			(uuid "a8801c52-e779-4771-b13a-f95a71003a0c")
 		)
 		(pad "5" thru_hole circle
 			(at 0 10.16)
@@ -3017,6 +3072,17 @@
 			(uuid "98ebbf7f-f8d0-424c-9d60-e6008a739662")
 		)
 		(pad "6" thru_hole circle
+			(at -2.54 12.7)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-SD_CMD-Pad6)_1")
+			(pinfunction "SD_CMD_6")
+			(pintype "bidirectional+no_connect")
+			(uuid "bd5d4e27-75af-4acf-9d47-447c1e8ccd29")
+		)
+		(pad "6" thru_hole circle
 			(at 0 12.7)
 			(size 1.7 1.7)
 			(drill 1.1)
@@ -3024,8 +3090,19 @@
 			(remove_unused_layers no)
 			(net "unconnected-(A1-SD_CMD-Pad6)")
 			(pinfunction "SD_CMD_6")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "448b5416-a605-4d86-8988-b15a869fe79e")
+		)
+		(pad "7" thru_hole circle
+			(at -2.54 15.24)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-SD_CLK-Pad7)")
+			(pinfunction "SD_CLK_7")
+			(pintype "bidirectional+no_connect")
+			(uuid "5acc91bc-741f-48b0-a95f-418e1289e095")
 		)
 		(pad "7" thru_hole circle
 			(at 0 15.24)
@@ -3033,10 +3110,21 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(A1-SD_CLK-Pad7)")
+			(net "unconnected-(A1-SD_CLK-Pad7)_1")
 			(pinfunction "SD_CLK_7")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "b61a1833-1649-4270-8546-6d5092a211b9")
+		)
+		(pad "8" thru_hole circle
+			(at -2.54 17.78)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-SPI1_CS-Pad8)")
+			(pinfunction "SPI1_CS_8")
+			(pintype "bidirectional")
+			(uuid "6be004b0-2b69-413b-8add-55069f2e84ac")
 		)
 		(pad "8" thru_hole circle
 			(at 0 17.78)
@@ -3050,6 +3138,17 @@
 			(uuid "639e5d91-9916-4eea-9cb1-16c2cf20145d")
 		)
 		(pad "9" thru_hole circle
+			(at -2.54 20.32)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "VISUAL_CLOCK")
+			(pinfunction "SPI1_SCK_9")
+			(pintype "bidirectional")
+			(uuid "17150d24-a636-498b-87e8-477b92597ef6")
+		)
+		(pad "9" thru_hole circle
 			(at 0 20.32)
 			(size 1.7 1.7)
 			(drill 1.1)
@@ -3059,6 +3158,17 @@
 			(pinfunction "SPI1_SCK_9")
 			(pintype "bidirectional")
 			(uuid "d147a61c-de4c-45f9-b08e-ff8c1560e4bc")
+		)
+		(pad "10" thru_hole circle
+			(at -2.54 22.86)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "VISUAL_LATCH")
+			(pinfunction "SPI1_POCI_10")
+			(pintype "bidirectional")
+			(uuid "af534329-f737-4efa-a9b2-de0da65469d1")
 		)
 		(pad "10" thru_hole circle
 			(at 0 22.86)
@@ -3072,6 +3182,17 @@
 			(uuid "e8305d74-8aae-4282-80a4-af9bd4b8f117")
 		)
 		(pad "11" thru_hole circle
+			(at -2.54 25.4)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "VISUAL_DATA")
+			(pinfunction "SPI1_PICO_11")
+			(pintype "bidirectional")
+			(uuid "5698d2a1-d17b-4e41-b041-645ea7a681ac")
+		)
+		(pad "11" thru_hole circle
 			(at 0 25.4)
 			(size 1.7 1.7)
 			(drill 1.1)
@@ -3083,6 +3204,17 @@
 			(uuid "2dd99132-69bd-4897-880f-9b0b6ebd3b36")
 		)
 		(pad "12" thru_hole circle
+			(at -2.54 27.94)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-I2C1_SCL-Pad12)_1")
+			(pinfunction "I2C1_SCL_12")
+			(pintype "bidirectional+no_connect")
+			(uuid "7dd6831e-0a90-45d8-b41e-589e38db9417")
+		)
+		(pad "12" thru_hole circle
 			(at 0 27.94)
 			(size 1.7 1.7)
 			(drill 1.1)
@@ -3090,8 +3222,19 @@
 			(remove_unused_layers no)
 			(net "unconnected-(A1-I2C1_SCL-Pad12)")
 			(pinfunction "I2C1_SCL_12")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "2d1ef67c-6a18-40ed-b498-f5e56210f7cb")
+		)
+		(pad "13" thru_hole circle
+			(at -2.54 30.48)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-I2C1_SDA-Pad13)_1")
+			(pinfunction "I2C1_SDA_13")
+			(pintype "bidirectional+no_connect")
+			(uuid "8eebef6f-7479-43b1-a82b-60bc4c54375c")
 		)
 		(pad "13" thru_hole circle
 			(at 0 30.48)
@@ -3101,8 +3244,19 @@
 			(remove_unused_layers no)
 			(net "unconnected-(A1-I2C1_SDA-Pad13)")
 			(pinfunction "I2C1_SDA_13")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "4c3b7198-ad99-4fb2-8c5c-0bdca5eae1d7")
+		)
+		(pad "14" thru_hole circle
+			(at -2.54 33.02)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-USART1_TX-Pad14)_1")
+			(pinfunction "USART1_TX_14")
+			(pintype "bidirectional+no_connect")
+			(uuid "f56c45f8-77e7-4cb4-b45e-09bd8b4bbc22")
 		)
 		(pad "14" thru_hole circle
 			(at 0 33.02)
@@ -3112,8 +3266,19 @@
 			(remove_unused_layers no)
 			(net "unconnected-(A1-USART1_TX-Pad14)")
 			(pinfunction "USART1_TX_14")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "b18e7546-40e8-4eb9-a140-cd564624eddd")
+		)
+		(pad "15" thru_hole circle
+			(at -2.54 35.56)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-USART1_RX-Pad15)")
+			(pinfunction "USART1_RX_15")
+			(pintype "bidirectional+no_connect")
+			(uuid "071e2eb7-052c-465b-99ec-fa708f8bcf83")
 		)
 		(pad "15" thru_hole circle
 			(at 0 35.56)
@@ -3121,10 +3286,21 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(A1-USART1_RX-Pad15)")
+			(net "unconnected-(A1-USART1_RX-Pad15)_1")
 			(pinfunction "USART1_RX_15")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "1c33dcd0-996f-4c5f-bd9e-d1c182dd0a8f")
+		)
+		(pad "16" thru_hole circle
+			(at -2.54 38.1)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "CODEC_INPUT_1")
+			(pinfunction "AUDIO_IN_1_16")
+			(pintype "input")
+			(uuid "15c4a3ee-8d96-4c65-8715-6c2c19bffdca")
 		)
 		(pad "16" thru_hole circle
 			(at 0 38.1)
@@ -3138,15 +3314,37 @@
 			(uuid "6b7922bf-5122-4642-98ba-a77f01ab7522")
 		)
 		(pad "17" thru_hole circle
-			(at 0 40.64)
+			(at -2.54 40.64)
 			(size 1.7 1.7)
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(A1-AUDIO_IN_2-Pad17)")
 			(pinfunction "AUDIO_IN_2_17")
-			(pintype "input")
+			(pintype "input+no_connect")
+			(uuid "52b7b395-2675-4189-83a0-4f1814853ecf")
+		)
+		(pad "17" thru_hole circle
+			(at 0 40.64)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-AUDIO_IN_2-Pad17)_1")
+			(pinfunction "AUDIO_IN_2_17")
+			(pintype "input+no_connect")
 			(uuid "a489622e-d274-4181-904c-56a2f84725e5")
+		)
+		(pad "18" thru_hole circle
+			(at -2.54 43.18)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "CODEC_OUTPUT_1")
+			(pinfunction "AUDIO_OUT_1_18")
+			(pintype "output")
+			(uuid "3293db23-6632-48ae-8948-724def90df27")
 		)
 		(pad "18" thru_hole circle
 			(at 0 43.18)
@@ -3160,6 +3358,17 @@
 			(uuid "14c8803f-a943-4b1c-813a-b0358f8f506f")
 		)
 		(pad "19" thru_hole circle
+			(at -2.54 45.72)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-AUDIO_OUT_2-Pad19)_1")
+			(pinfunction "AUDIO_OUT_2_19")
+			(pintype "output+no_connect")
+			(uuid "b2baa19c-5c87-412e-a0eb-008758a256f5")
+		)
+		(pad "19" thru_hole circle
 			(at 0 45.72)
 			(size 1.7 1.7)
 			(drill 1.1)
@@ -3167,8 +3376,19 @@
 			(remove_unused_layers no)
 			(net "unconnected-(A1-AUDIO_OUT_2-Pad19)")
 			(pinfunction "AUDIO_OUT_2_19")
-			(pintype "output")
+			(pintype "output+no_connect")
 			(uuid "874b7f8d-3013-463b-a85e-cc5c77f8590f")
+		)
+		(pad "20" thru_hole circle
+			(at -2.54 48.26)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "AGND_20")
+			(pintype "power_in")
+			(uuid "69b15710-4ddf-4c0d-a193-d48edc80772d")
 		)
 		(pad "20" thru_hole circle
 			(at 0 48.26)
@@ -3189,8 +3409,19 @@
 			(remove_unused_layers no)
 			(net "unconnected-(A1-3V3_A-Pad21)")
 			(pinfunction "3V3_A_21")
-			(pintype "power_out")
+			(pintype "power_out+no_connect")
 			(uuid "6d72486a-fd4b-426f-aed6-adf82166ccef")
+		)
+		(pad "21" thru_hole circle
+			(at 17.78 48.26)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-3V3_A-Pad21)_1")
+			(pinfunction "3V3_A_21")
+			(pintype "power_out+no_connect")
+			(uuid "d829f44d-2b77-4209-84fa-b4f76a2a7f67")
 		)
 		(pad "22" thru_hole circle
 			(at 15.24 45.72)
@@ -3203,6 +3434,17 @@
 			(pintype "bidirectional")
 			(uuid "ede6b7dc-0a6d-46fa-a760-09274de6ee53")
 		)
+		(pad "22" thru_hole circle
+			(at 17.78 45.72)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "PHOTODIODE_GROUP_1X")
+			(pinfunction "ADC_0_22")
+			(pintype "bidirectional")
+			(uuid "3753653b-bdd6-48e2-805d-26b80c65f13c")
+		)
 		(pad "23" thru_hole circle
 			(at 15.24 43.18)
 			(size 1.7 1.7)
@@ -3213,6 +3455,17 @@
 			(pinfunction "ADC_1_23")
 			(pintype "bidirectional")
 			(uuid "67a623f1-1687-4e7a-b6e3-18bccd02c9d6")
+		)
+		(pad "23" thru_hole circle
+			(at 17.78 43.18)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "PHOTODIODE_GROUP_1Y")
+			(pinfunction "ADC_1_23")
+			(pintype "bidirectional")
+			(uuid "4a4f2c26-b041-47ec-92fe-f741a67f3b09")
 		)
 		(pad "24" thru_hole circle
 			(at 15.24 40.64)
@@ -3225,6 +3478,17 @@
 			(pintype "bidirectional")
 			(uuid "9b50d274-4551-4eb8-b464-3ff052f05ef4")
 		)
+		(pad "24" thru_hole circle
+			(at 17.78 40.64)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "PHOTODIODE_GROUP_2X")
+			(pinfunction "ADC_2_24")
+			(pintype "bidirectional")
+			(uuid "e811a57f-8e4f-4390-8cba-54d41ddff399")
+		)
 		(pad "25" thru_hole circle
 			(at 15.24 38.1)
 			(size 1.7 1.7)
@@ -3235,6 +3499,17 @@
 			(pinfunction "ADC_3_25")
 			(pintype "bidirectional")
 			(uuid "1b7248ba-d93a-4168-b799-871e49d25573")
+		)
+		(pad "25" thru_hole circle
+			(at 17.78 38.1)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "PHOTODIODE_GROUP_2Y")
+			(pinfunction "ADC_3_25")
+			(pintype "bidirectional")
+			(uuid "6910e0ff-3528-440e-bcfe-1e057f29a1c2")
 		)
 		(pad "26" thru_hole circle
 			(at 15.24 35.56)
@@ -3247,6 +3522,17 @@
 			(pintype "bidirectional")
 			(uuid "b5b44c30-b3cb-4dcb-a5f8-e5ac1aebb274")
 		)
+		(pad "26" thru_hole circle
+			(at 17.78 35.56)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "MUX_ADDRESS_A")
+			(pinfunction "ADC_4_26")
+			(pintype "bidirectional")
+			(uuid "d43af5e5-1c49-4c01-9e80-9523c851328b")
+		)
 		(pad "27" thru_hole circle
 			(at 15.24 33.02)
 			(size 1.7 1.7)
@@ -3258,6 +3544,17 @@
 			(pintype "bidirectional")
 			(uuid "bff1e53a-4f11-4014-9f13-f0f7988b2667")
 		)
+		(pad "27" thru_hole circle
+			(at 17.78 33.02)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "MUX_ADDRESS_B")
+			(pinfunction "ADC_5_27")
+			(pintype "bidirectional")
+			(uuid "8a40a324-a5a7-4934-88af-0cf6843aee87")
+		)
 		(pad "28" thru_hole circle
 			(at 15.24 30.48)
 			(size 1.7 1.7)
@@ -3266,8 +3563,19 @@
 			(remove_unused_layers no)
 			(net "unconnected-(A1-ADC_6-Pad28)")
 			(pinfunction "ADC_6_28")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "8cb850a8-1c66-47af-9790-5daee30c781e")
+		)
+		(pad "28" thru_hole circle
+			(at 17.78 30.48)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-ADC_6-Pad28)_1")
+			(pinfunction "ADC_6_28")
+			(pintype "bidirectional+no_connect")
+			(uuid "e597af0d-6533-4017-82cf-3dae6d8b23bc")
 		)
 		(pad "29" thru_hole circle
 			(at 15.24 27.94)
@@ -3275,10 +3583,21 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(net "unconnected-(A1-DAC_OUT2-Pad29)_1")
+			(pinfunction "DAC_OUT2_29")
+			(pintype "bidirectional+no_connect")
+			(uuid "b98e7c1a-a54e-4659-afc3-406854399cf0")
+		)
+		(pad "29" thru_hole circle
+			(at 17.78 27.94)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
 			(net "unconnected-(A1-DAC_OUT2-Pad29)")
 			(pinfunction "DAC_OUT2_29")
-			(pintype "bidirectional")
-			(uuid "b98e7c1a-a54e-4659-afc3-406854399cf0")
+			(pintype "bidirectional+no_connect")
+			(uuid "3ada799a-92cb-4bc8-bb6a-af8bdc378829")
 		)
 		(pad "30" thru_hole circle
 			(at 15.24 25.4)
@@ -3288,8 +3607,19 @@
 			(remove_unused_layers no)
 			(net "unconnected-(A1-DAC_OUT1-Pad30)")
 			(pinfunction "DAC_OUT1_30")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "4a98f8d6-90d1-4ea1-abec-0df6f303a0b3")
+		)
+		(pad "30" thru_hole circle
+			(at 17.78 25.4)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "unconnected-(A1-DAC_OUT1-Pad30)_1")
+			(pinfunction "DAC_OUT1_30")
+			(pintype "bidirectional+no_connect")
+			(uuid "d8281d59-aea7-4462-a10f-19d05ed266fa")
 		)
 		(pad "31" thru_hole circle
 			(at 15.24 22.86)
@@ -3302,6 +3632,17 @@
 			(pintype "bidirectional")
 			(uuid "3beff2d8-e856-485b-8257-8284ee6b68b9")
 		)
+		(pad "31" thru_hole circle
+			(at 17.78 22.86)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "BUTTON_1")
+			(pinfunction "SAI2_MCLK_31")
+			(pintype "bidirectional")
+			(uuid "7cd6c2c5-65ff-4959-a76d-d3adc1323804")
+		)
 		(pad "32" thru_hole circle
 			(at 15.24 20.32)
 			(size 1.7 1.7)
@@ -3312,6 +3653,17 @@
 			(pinfunction "SAI2_SD_B_32")
 			(pintype "bidirectional")
 			(uuid "ea6643e1-0762-4f74-8ca7-53f80fe3d994")
+		)
+		(pad "32" thru_hole circle
+			(at 17.78 20.32)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "BUTTON_2")
+			(pinfunction "SAI2_SD_B_32")
+			(pintype "bidirectional")
+			(uuid "88e631c5-126f-45e6-9dfa-906e3ba8c414")
 		)
 		(pad "33" thru_hole circle
 			(at 15.24 17.78)
@@ -3324,6 +3676,17 @@
 			(pintype "bidirectional")
 			(uuid "b7194792-8a9a-4f19-939c-876dc37aa7a9")
 		)
+		(pad "33" thru_hole circle
+			(at 17.78 17.78)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "BUTTON_3")
+			(pinfunction "SAI2_SD_A_33")
+			(pintype "bidirectional")
+			(uuid "46dc6c9c-8012-4d09-8b38-9ed9e22772d2")
+		)
 		(pad "34" thru_hole circle
 			(at 15.24 15.24)
 			(size 1.7 1.7)
@@ -3335,16 +3698,38 @@
 			(pintype "bidirectional")
 			(uuid "322b22b2-7b11-4cd8-9a69-9680932f387d")
 		)
+		(pad "34" thru_hole circle
+			(at 17.78 15.24)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "BUTTON_4")
+			(pinfunction "SAI2_FS_34")
+			(pintype "bidirectional")
+			(uuid "f53402d3-f005-49ca-b120-1f27a5f9efc1")
+		)
 		(pad "35" thru_hole circle
 			(at 15.24 12.7)
 			(size 1.7 1.7)
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(net "unconnected-(A1-SAI2_SCK-Pad35)_1")
+			(pinfunction "SAI2_SCK_35")
+			(pintype "bidirectional+no_connect")
+			(uuid "e352ad80-51f9-4f29-83c2-f52f6e52cf70")
+		)
+		(pad "35" thru_hole circle
+			(at 17.78 12.7)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
 			(net "unconnected-(A1-SAI2_SCK-Pad35)")
 			(pinfunction "SAI2_SCK_35")
-			(pintype "bidirectional")
-			(uuid "e352ad80-51f9-4f29-83c2-f52f6e52cf70")
+			(pintype "bidirectional+no_connect")
+			(uuid "308eeb52-30ec-4f11-8a19-405ae5367571")
 		)
 		(pad "36" thru_hole circle
 			(at 15.24 10.16)
@@ -3352,10 +3737,21 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(net "unconnected-(A1-USB_D_--Pad36)_1")
+			(pinfunction "USB_D_-_36")
+			(pintype "bidirectional+no_connect")
+			(uuid "c9979223-c36f-4ed8-b950-060cbe50b29b")
+		)
+		(pad "36" thru_hole circle
+			(at 17.78 10.16)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
 			(net "unconnected-(A1-USB_D_--Pad36)")
 			(pinfunction "USB_D_-_36")
-			(pintype "bidirectional")
-			(uuid "c9979223-c36f-4ed8-b950-060cbe50b29b")
+			(pintype "bidirectional+no_connect")
+			(uuid "84ed3ece-9a96-4291-b20e-1664898532fe")
 		)
 		(pad "37" thru_hole circle
 			(at 15.24 7.62)
@@ -3363,10 +3759,21 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
+			(net "unconnected-(A1-USB_D_+-Pad37)_1")
+			(pinfunction "USB_D_+_37")
+			(pintype "bidirectional+no_connect")
+			(uuid "8d2634cb-3a22-4205-ac29-a52450a86314")
+		)
+		(pad "37" thru_hole circle
+			(at 17.78 7.62)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
 			(net "unconnected-(A1-USB_D_+-Pad37)")
 			(pinfunction "USB_D_+_37")
-			(pintype "bidirectional")
-			(uuid "8d2634cb-3a22-4205-ac29-a52450a86314")
+			(pintype "bidirectional+no_connect")
+			(uuid "1a940739-ae47-425c-b837-f6c9f7faff66")
 		)
 		(pad "38" thru_hole circle
 			(at 15.24 5.08)
@@ -3374,10 +3781,21 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(A1-3V3_D-Pad38)")
+			(net "+3.3V")
 			(pinfunction "3V3_D_38")
 			(pintype "power_out")
 			(uuid "57b3560b-d5c3-404a-aa20-22ade49b22c3")
+		)
+		(pad "38" thru_hole circle
+			(at 17.78 5.08)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+3.3V")
+			(pinfunction "3V3_D_38")
+			(pintype "power_out")
+			(uuid "54640808-425d-440c-af06-bc335bd81c2d")
 		)
 		(pad "39" thru_hole circle
 			(at 15.24 2.54)
@@ -3390,6 +3808,17 @@
 			(pintype "power_in")
 			(uuid "7e703c84-0094-4503-a74e-02278f1cbc5f")
 		)
+		(pad "39" thru_hole circle
+			(at 17.78 2.54)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "+12V")
+			(pinfunction "VIN_39")
+			(pintype "power_in")
+			(uuid "34124992-b613-4e65-9f9a-4b4a02e8dce6")
+		)
 		(pad "40" thru_hole circle
 			(at 15.24 0)
 			(size 1.7 1.7)
@@ -3400,6 +3829,17 @@
 			(pinfunction "DGND_40")
 			(pintype "power_in")
 			(uuid "8a32aca3-8ea4-4507-baa8-6db2e9a7e04e")
+		)
+		(pad "40" thru_hole circle
+			(at 17.78 0)
+			(size 1.7 1.7)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "DGND_40")
+			(pintype "power_in")
+			(uuid "6d3156da-3e1a-4334-89b1-4b9785ef1172")
 		)
 		(embedded_fonts no)
 		(model "${KICAD10_3DMODEL_DIR}/Module.3dshapes/Electrosmith_Daisy_Seed.step"
@@ -3631,7 +4071,7 @@
 		(property "Reference" "SW3"
 			(at 3.25 -2 0)
 			(layer "F.SilkS")
-			(uuid "9798b0be-3b63-4aa3-899d-dd1089ec63d6")
+			(uuid "f704e0d4-dd10-4699-bbdb-219a1f884a92")
 			(effects
 				(font
 					(size 1 1)
@@ -3642,7 +4082,7 @@
 		(property "Value" "SW_Push"
 			(at 3.75 6.7 0)
 			(layer "F.Fab")
-			(uuid "a3408188-c193-48fc-9b74-abed82e68b86")
+			(uuid "4d27be2c-ce5c-4497-8085-c2786bd51640")
 			(effects
 				(font
 					(size 1 1)
@@ -3655,7 +4095,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "807af853-1b2b-4c30-b76a-c3b3e73581f5")
+			(uuid "6cf3689e-07d2-4265-a16f-57531f1febad")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3668,7 +4108,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0bbe1e94-eb16-473f-a990-d2d641fd9c0c")
+			(uuid "c21df98a-d955-4eb2-b349-b80d41ea978a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3985,7 +4425,7 @@
 		(property "Reference" "D1"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "9fb55e91-a0bf-4cdf-9994-51326432feda")
+			(uuid "76cae3dc-e377-4316-b4e6-9dfec82ac4d1")
 			(effects
 				(font
 					(size 1 1)
@@ -3996,7 +4436,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "f9171ad1-9fbe-4bc3-afd3-2d055e6ee19e")
+			(uuid "b364dc8a-c9ec-4d93-b277-1c3231930aab")
 			(effects
 				(font
 					(size 1 1)
@@ -4008,7 +4448,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "08d119c0-5f91-48fb-98f8-84c388bc00ee")
+			(uuid "daef117f-bedd-4b18-a79f-75455a63699b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4019,7 +4459,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "76bb93b0-c075-4715-b842-9d0a1633a577")
+			(uuid "6b0f519b-0b7e-4c6f-bbd8-6c842aa591cc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4427,7 +4867,7 @@
 		(property "Reference" "D2"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "3403c5fb-0f51-4be9-8530-40a1f458c8de")
+			(uuid "9f30d24e-b0bd-4088-ab5c-9f90136b64e1")
 			(effects
 				(font
 					(size 1 1)
@@ -4438,7 +4878,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "d94d502f-89ae-4149-9017-be3ac32fd464")
+			(uuid "05cb8dc0-234d-4bad-9c3e-4aaf5a042add")
 			(effects
 				(font
 					(size 1 1)
@@ -4450,7 +4890,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7978c323-c12f-4c83-a5bb-688d1f00617d")
+			(uuid "317e5454-cb46-4d10-80b7-89afbd85042e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4461,7 +4901,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "42b53fae-7057-4ee7-9c6d-bd93fb837a63")
+			(uuid "a2b533e0-7a74-4a05-88a2-94e50da4b712")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4652,11 +5092,115 @@
 			)
 		)
 	)
-	(footprint "Package_DIP:DIP-16_W7.62mm_Socket"
+	(footprint "MountingHole:MountingHole_3.2mm_M3"
 		(locked yes)
 		(layer "F.Cu")
+		(uuid "424567e1-bcfa-40e8-9293-8a895bc1240f")
+		(at -81.5 50)
+		(descr "Mounting Hole 3.2mm, M3, no annular, generated by kicad-footprint-generator mountinghole.py")
+		(tags "mountinghole M3")
+		(property "Reference" "H1"
+			(at 0 -4.15 0)
+			(layer "F.SilkS")
+			(uuid "83d08cff-8b60-4a6b-94c3-b5713d1ec124")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 0 4.15 0)
+			(layer "F.Fab")
+			(uuid "179b0d9d-46a3-4635-8fe6-bf23f5e391c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d6d5852-d96c-4894-b883-5625491e92b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4225c3f3-a564-4131-8471-319081d16209")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(path "/89dfc201-9d25-4804-aa2a-a5cf9072fa6c")
+		(sheetname "/Root/")
+		(sheetfile "dyrm_transmit_00.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 3.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "d6ef5213-32e3-402b-8a6e-0a903340aa0f")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 3.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "782c7309-4570-473c-a235-60468314566d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "ad0d644d-3514-45ac-b4ac-eaf0672966a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 3.2 3.2)
+			(drill 3.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "f642c696-7faa-487e-9ca1-1f75d51397f4")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "Package_DIP:DIP-16_W7.62mm_Socket"
+		(layer "F.Cu")
 		(uuid "43af6491-d928-4251-ad24-18276d16d587")
-		(at -71 116.92)
+		(at -71 113.11)
 		(descr "16-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils), Socket")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil Socket")
 		(property "Reference" "U2"
@@ -4873,7 +5417,7 @@
 			)
 		)
 		(point
-			(at -67.19 125.81)
+			(at -67.19 122)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "3f08a15c-c870-419a-8364-b97c4edf00ca")
@@ -5219,13 +5763,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4d233dd0-10cf-43c0-9481-4204bb94e837")
-		(at -76.19 128 180)
+		(at -76.19 125 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R13"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "013f6fc2-52ff-441e-850b-7b0cd0a029af")
+			(uuid "04b723e4-c7d3-4a2b-8d25-37b1baef33b0")
 			(effects
 				(font
 					(size 1 1)
@@ -5236,7 +5780,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "cc83635a-27e3-471e-bee9-bfbbc4b33e00")
+			(uuid "bc5925b5-ca5c-4120-a896-c655b91095a8")
 			(effects
 				(font
 					(size 1 1)
@@ -5248,7 +5792,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "24ec34b3-191e-48c8-8fbf-6aa4fb5f04d8")
+			(uuid "64422acd-c512-41b3-9f28-f0fd4f9dc278")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5259,7 +5803,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b03c2488-b1b0-4955-a55a-cd1996fce5dc")
+			(uuid "0b4d64ef-8c22-4195-9926-50c882a45708")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5427,13 +5971,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "558af3d5-237a-419f-b2e4-b2b3fbf769ae")
-		(at -76.19 119 180)
+		(at -76.19 116 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R10"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "e58e1b5c-18b7-4895-98ce-0f24658c72cc")
+			(uuid "e316b531-bc76-40dd-a2ee-f0ad1e42c0d4")
 			(effects
 				(font
 					(size 1 1)
@@ -5444,7 +5988,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "7e51bbf2-a643-432b-ab28-2c461a62428c")
+			(uuid "2b602725-36a2-499e-9ed4-981f178622c2")
 			(effects
 				(font
 					(size 1 1)
@@ -5456,7 +6000,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a56d34c5-7f04-4cb6-a23a-22405b6c0e9d")
+			(uuid "e175fbb0-e8c9-4693-a4b5-f0cb235b7214")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5467,7 +6011,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "572ae1ba-17e6-4475-9834-0d3ac5a44c46")
+			(uuid "7587ef94-0a91-468e-b425-3b0e83cf9d71")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5641,7 +6185,7 @@
 		(property "Reference" "SW4"
 			(at 3.25 -2 0)
 			(layer "F.SilkS")
-			(uuid "a3ad02de-dbab-47a4-a593-25ca4be38e2b")
+			(uuid "affccd01-7a51-4ea1-845c-90cf77853df3")
 			(effects
 				(font
 					(size 1 1)
@@ -5652,7 +6196,7 @@
 		(property "Value" "SW_Push"
 			(at 3.75 6.7 0)
 			(layer "F.Fab")
-			(uuid "13eacc9e-429e-4915-88a9-a93e3d1cbf80")
+			(uuid "fa9bc9ea-175a-4243-a62d-2a53ee54a93e")
 			(effects
 				(font
 					(size 1 1)
@@ -5665,7 +6209,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "832e2b9e-d7ab-40b3-a320-33052a971168")
+			(uuid "fdbeebfe-18f6-42c6-819e-5876a642473f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5678,7 +6222,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8791d780-4cfe-463a-acac-bcb50641ecbc")
+			(uuid "623d466b-1c89-481c-a505-19971a43e260")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6457,13 +7001,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "69a77ddd-b5ac-47d6-9563-996f26499f10")
-		(at -76.19 60 180)
+		(at -76.19 61 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R3"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "36719c7d-263e-45bf-91d2-362c6c9ce7e9")
+			(uuid "f1c5d1d3-1199-44b4-8478-cac9e6c77ff9")
 			(effects
 				(font
 					(size 1 1)
@@ -6474,7 +7018,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "699c9723-7a57-4b0d-aecd-48868113810a")
+			(uuid "7f6a24b6-050a-4544-9800-26f0f1136dc9")
 			(effects
 				(font
 					(size 1 1)
@@ -6486,7 +7030,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0a1de8d0-f1f3-4a17-87ed-1da93bdca0a9")
+			(uuid "139def22-3f4a-412b-8a26-099f18bd93e4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6497,7 +7041,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0d0f19ce-c9db-4d21-9e18-727ff8daf853")
+			(uuid "2a6d037f-4e6a-4e72-8d16-5c95ab14a643")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6873,13 +7417,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "76fe3391-dbb0-4dfd-8d6c-396044c9dd65")
-		(at -76.19 137 180)
+		(at -76.19 134 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R16"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "9e0cb8a6-3775-4511-85af-f2a7795d31a3")
+			(uuid "2fb5efa7-8df8-40a7-af38-fb3f88b26510")
 			(effects
 				(font
 					(size 1 1)
@@ -6890,7 +7434,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "8fd6c1c3-6209-46b9-9582-4456df68a8fb")
+			(uuid "056bf38e-2a35-45b7-b441-8b5bccc34a87")
 			(effects
 				(font
 					(size 1 1)
@@ -6902,7 +7446,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bb75e345-d86a-44d2-a3a4-2e1cccda3824")
+			(uuid "9506ca70-3396-400c-9a48-80358d42b230")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6913,7 +7457,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2f709a3c-4c7b-4edf-9d23-c96be6f2be74")
+			(uuid "99a61a95-1b5c-4143-be26-6a32951aa663")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7081,13 +7625,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "85d23deb-118d-4e9a-bac2-f1f6d7c5ea67")
-		(at -76.19 116 180)
+		(at -76.19 113 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R9"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "70cc7ce5-24ed-483e-8d65-57253cb9d788")
+			(uuid "ed3e1f70-45ba-414a-8713-de8083ab6b38")
 			(effects
 				(font
 					(size 1 1)
@@ -7098,7 +7642,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "cc3801c4-23ec-4601-85e2-36077a389f1b")
+			(uuid "8a0b4137-9a49-4d7a-8b13-12e440f371ef")
 			(effects
 				(font
 					(size 1 1)
@@ -7110,7 +7654,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "97e116c2-3e64-4283-b35e-15499a81ba07")
+			(uuid "81d06005-61c7-46f7-93af-063f0b437c8a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7121,7 +7665,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "01e6d5ee-39ec-4e1b-8cb0-25da8e602379")
+			(uuid "00ba1d52-6b2b-47e6-8469-c907d9794ace")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7295,7 +7839,7 @@
 		(property "Reference" "D6"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "62cd6893-b2e3-486c-9925-a431eb4f0fc7")
+			(uuid "e1f08a76-a8ff-47f0-9d24-ca3c501f5cee")
 			(effects
 				(font
 					(size 1 1)
@@ -7306,7 +7850,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "d96cc858-3bf3-49e0-8b76-77efb960a9fe")
+			(uuid "77c22203-3412-46d8-ba51-87cc47df31e2")
 			(effects
 				(font
 					(size 1 1)
@@ -7318,7 +7862,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "48247d06-8aa3-47f2-9c3a-c1e65ec499a9")
+			(uuid "ea3763ab-8f1c-4afa-9ede-13095cc36f77")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7329,7 +7873,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a259fca7-0211-4cda-8790-fb8047e26e79")
+			(uuid "4297ef33-854a-47c2-afe8-0888dd191485")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7529,7 +8073,7 @@
 		(property "Reference" "D16"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "07e947a1-500a-46c0-a5ef-37cfd2500bfb")
+			(uuid "d00328f1-82e5-4c91-be6d-adf3fd6aa81c")
 			(effects
 				(font
 					(size 1 1)
@@ -7540,7 +8084,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "8bc1b15c-2e1a-427b-ac7b-8df0412cc011")
+			(uuid "17295504-d2fe-42f6-8441-866feb94bf54")
 			(effects
 				(font
 					(size 1 1)
@@ -7552,7 +8096,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4ae53eee-5780-444e-89b1-e660d99580e7")
+			(uuid "f92a0302-8e2b-4d56-b210-a09f406c174e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7563,7 +8107,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "91e781e4-a206-49b9-a57c-43e6bc767ff4")
+			(uuid "3af4a19d-9e6f-4136-9bf0-836aac59a817")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7971,7 +8515,7 @@
 		(property "Reference" "D10"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "7e50892f-6995-44f5-9bd0-9ef884b67235")
+			(uuid "9430fa4a-885d-416f-94ae-8da2024aa837")
 			(effects
 				(font
 					(size 1 1)
@@ -7982,7 +8526,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "44e5d36e-ba11-4e06-b180-5df36dd1dbc4")
+			(uuid "11a60275-6e89-4f30-a2d9-e98e5691114a")
 			(effects
 				(font
 					(size 1 1)
@@ -7994,7 +8538,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "16bff163-f280-432c-9741-bdf53fa433aa")
+			(uuid "08e644b4-b325-46f5-bb82-bafc34c929f1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8005,7 +8549,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "32d67ab8-f9fa-40fd-a6c5-b72958ba084e")
+			(uuid "df382356-629e-45d9-9e42-1df7fbddda34")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8199,13 +8743,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "9bd2a470-f653-4d1c-b685-2e22651aeed3")
-		(at -76.19 125 180)
+		(at -76.19 122 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R12"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "9ad7e804-2005-42b4-96be-fc1e007d126d")
+			(uuid "dfc240fa-bc91-42ad-9383-39f847785a74")
 			(effects
 				(font
 					(size 1 1)
@@ -8216,7 +8760,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "936dd21c-22e4-49ac-acbd-101d69f04d46")
+			(uuid "b9127b21-ee7c-4d9a-96f3-2d832d873ed7")
 			(effects
 				(font
 					(size 1 1)
@@ -8228,7 +8772,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ce76c0b1-9a16-414c-afa9-dd987a30323e")
+			(uuid "f8d0ae42-b1c1-438e-8ada-f1ae8ddbc787")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8239,7 +8783,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "262672c3-5316-46eb-9630-16230630e803")
+			(uuid "570c11ad-624e-49bb-9259-2336fd4b719a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8413,7 +8957,7 @@
 		(property "Reference" "D15"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "826cbc06-dec9-4a76-8ca7-f76828e8dfd4")
+			(uuid "74190e2a-21d9-4f31-b82a-b4a83c6a7cfe")
 			(effects
 				(font
 					(size 1 1)
@@ -8424,7 +8968,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "c18350f4-37e7-4376-8e2f-1b778f2254bf")
+			(uuid "a785054a-5143-4779-a8e3-dbc4fefdf070")
 			(effects
 				(font
 					(size 1 1)
@@ -8436,7 +8980,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6308ad1b-f9ee-40ae-ae67-7695675693a3")
+			(uuid "8fa87926-bed4-486b-b4f6-99b6c81f24ad")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8447,7 +8991,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6b080911-89cd-4693-81a8-cfe63591bc70")
+			(uuid "cfafd6bf-cc71-486c-aace-85ee91c11d1b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8641,13 +9185,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a797a8e1-c749-4a22-85ba-2f10e64721f9")
-		(at -76.19 57 180)
+		(at -76.19 58 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R2"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "6c6b394f-b4e3-48f2-bd93-5307c608c257")
+			(uuid "24e7ee7b-6cfe-41dd-8666-132a2cd6c499")
 			(effects
 				(font
 					(size 1 1)
@@ -8658,7 +9202,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "fb744ea8-a501-47e3-a9d0-9d16bfd6a41e")
+			(uuid "d202212f-839d-432c-814f-8e302924baa4")
 			(effects
 				(font
 					(size 1 1)
@@ -8670,7 +9214,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dd8c81f2-2431-4b30-8053-75e853b5a33f")
+			(uuid "217315d6-ee30-4b52-a03a-f2cfcdc8c770")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8681,7 +9225,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "424b5228-eaee-49e7-b03a-f45517abf0e2")
+			(uuid "dcaa0413-a99f-4674-80ef-e76d431c1223")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8855,7 +9399,7 @@
 		(property "Reference" "D11"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "ad7c04cc-c9d0-4a39-b311-132be0eb2ca6")
+			(uuid "9743c25c-2ab0-44a1-8675-079fe5f25553")
 			(effects
 				(font
 					(size 1 1)
@@ -8866,7 +9410,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "79cb4bc1-3f6f-4d7b-b0a7-b3612e49884d")
+			(uuid "1157c0ec-0d22-4ee5-9e7d-a7f383d9babf")
 			(effects
 				(font
 					(size 1 1)
@@ -8878,7 +9422,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "703f4b78-05a9-40c3-9266-e9454457b706")
+			(uuid "52830834-4ddc-4c28-a6ef-84a95db277c4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8889,7 +9433,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "90a23114-538b-4f7d-bb2d-49492c30a551")
+			(uuid "86d679b5-585f-411b-85f3-6ddbeaa0986f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9231,13 +9775,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "b0a377b7-f0f8-4e5d-889d-6811bdf18d28")
-		(at -76.19 134 180)
+		(at -76.19 131 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R15"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "6f233cf4-30a0-4600-9d94-c7a62a866d22")
+			(uuid "9311dfb9-b103-4084-a80d-ae5825a47f51")
 			(effects
 				(font
 					(size 1 1)
@@ -9248,7 +9792,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "f387622e-6e9b-4238-a42e-d36313a9e4ac")
+			(uuid "932df417-f1f5-491c-99c0-d6b1324b0c26")
 			(effects
 				(font
 					(size 1 1)
@@ -9260,7 +9804,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bfb2577c-9d98-4389-9cdf-4c0a2e99fe3a")
+			(uuid "a37b388a-acd9-4426-a06c-1e13776dbc8a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9271,7 +9815,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4f65707f-32c4-4e5c-9940-32505c9e586b")
+			(uuid "1e32aa8f-8c14-4eaa-8e36-34133332ec30")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9439,13 +9983,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "b47e05fa-3cd0-4c79-bf7d-c77fdfcc1411")
-		(at -76.19 75 180)
+		(at -76.19 76 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R8"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "bf29cef8-53c2-4c4b-8d02-31667b980222")
+			(uuid "19d101d6-4318-48d6-8a35-1057f5f7a5ff")
 			(effects
 				(font
 					(size 1 1)
@@ -9456,7 +10000,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "5a08ccbb-6ee3-45d1-a795-91e755bc3b5b")
+			(uuid "b4f673bb-2dd6-4262-a4c4-093d4562177f")
 			(effects
 				(font
 					(size 1 1)
@@ -9468,7 +10012,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "20ef3ff7-c30d-409a-ba31-14b889edde80")
+			(uuid "045d114a-dc87-40f0-a662-2f31c94a4156")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9479,7 +10023,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b49680aa-af07-4927-b146-b99b2f4fdb9d")
+			(uuid "a685738e-80ec-4f55-ba2f-fc6617a3498b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9653,7 +10197,7 @@
 		(property "Reference" "D8"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "a6f8ab9f-2435-4c29-b3ab-d48883b227d4")
+			(uuid "894af3ce-6981-4f88-b4af-2eb2a57ddaba")
 			(effects
 				(font
 					(size 1 1)
@@ -9664,7 +10208,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "e7127190-c094-4022-8787-8736a9657c39")
+			(uuid "d50f0dfa-958a-4f54-a42d-ef38ef732ae9")
 			(effects
 				(font
 					(size 1 1)
@@ -9676,7 +10220,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "74840a8f-0826-4420-8601-fa34f209264e")
+			(uuid "80814de4-9997-4338-875a-0408abf62acd")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9687,7 +10231,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "18601125-2c4f-4408-8b44-4f8acdbca18e")
+			(uuid "cfb01689-d07e-4246-90ce-74edeb81c749")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9881,13 +10425,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "ba3a6c75-9dae-492f-8aee-21818e8f1a51")
-		(at -76.19 72 180)
+		(at -76.19 73 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R7"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "56e8ca5b-a10c-4e22-949b-a3c362a47401")
+			(uuid "6afce6ae-3413-4742-a224-5f5f361b0e13")
 			(effects
 				(font
 					(size 1 1)
@@ -9898,7 +10442,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "0c3dbd3f-6761-4cb7-91c4-d918ce4795c9")
+			(uuid "ba275e88-461d-4256-90dd-4ef577c46aec")
 			(effects
 				(font
 					(size 1 1)
@@ -9910,7 +10454,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c285d1b3-8c64-45fb-807f-fdce7e8c83c9")
+			(uuid "d3f75da7-3008-4f1e-a633-61d34915a2dc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9921,7 +10465,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9984f588-ddb3-43fa-95fe-9fffbcd81ff1")
+			(uuid "00e16130-baf0-472b-bf41-babbd6aa851d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10303,7 +10847,7 @@
 		(property "Reference" "D3"
 			(at 1.27 -2.96 0)
 			(layer "F.SilkS")
-			(uuid "76510834-7713-4fbb-b78e-fbb71556db22")
+			(uuid "d734d57d-5fb7-4493-a535-9ccdd48c7a95")
 			(effects
 				(font
 					(size 1 1)
@@ -10314,7 +10858,7 @@
 		(property "Value" "LED"
 			(at 1.27 2.96 0)
 			(layer "F.Fab")
-			(uuid "c0a39511-1ff5-44a0-9f46-f9d0fe9bb6bf")
+			(uuid "33dd960c-1542-409d-8cb7-794d9f8085ff")
 			(effects
 				(font
 					(size 1 1)
@@ -10326,7 +10870,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "81e4977e-a5bd-470f-8dc1-a9ec52bd14b6")
+			(uuid "2608849e-37fa-4642-8614-be926899a386")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10337,7 +10881,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9e195faf-356a-4137-88f1-501fad6bea91")
+			(uuid "279eda04-fabe-48b5-9497-247b6f4b26c8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10531,13 +11075,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c26a222a-ac23-4aba-8216-d0a07959eba1")
-		(at -76.19 54 180)
+		(at -76.19 55 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R1"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "8f036355-bf70-4203-bcbc-3a17b988cd68")
+			(uuid "48c7a281-fa20-48df-91b5-3ecbbba07d53")
 			(effects
 				(font
 					(size 1 1)
@@ -10548,7 +11092,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "90d8619d-c6aa-4df8-8204-44954c187434")
+			(uuid "5b7d3ac9-f466-49c2-bea5-a131a7e9a567")
 			(effects
 				(font
 					(size 1 1)
@@ -10560,7 +11104,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f109ded3-072c-42ad-abcb-07efef4a3273")
+			(uuid "82d91cb6-fecd-4eaa-8607-30cf58291aef")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10571,7 +11115,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c0b6c880-02fb-458e-b5d4-fd73dce57a81")
+			(uuid "5b4e0620-d186-48bb-9e6f-7499a0963daa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10787,7 +11331,7 @@
 			)
 		)
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*")
-		(path "/9ed7a7df-d7b9-47f1-9ed5-f408bff3cdc0")
+		(path "/fa8c9726-30da-464c-b77c-f87bb9976489")
 		(sheetname "/Root/")
 		(sheetfile "dyrm_transmit_00.kicad_sch")
 		(units
@@ -11976,13 +12520,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "cd82daea-64a4-4f24-bdff-ca23b9eba940")
-		(at -76.19 131 180)
+		(at -76.19 128 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R14"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "9b13f2dd-444f-48a3-a3da-1f93bb2ddce4")
+			(uuid "35f517c5-e3b2-4d1d-9fd5-50b16828e9ee")
 			(effects
 				(font
 					(size 1 1)
@@ -11993,7 +12537,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "1a2f702f-ea24-477c-af30-4072b476eb13")
+			(uuid "b8faa9db-f07e-417a-b014-71258602869d")
 			(effects
 				(font
 					(size 1 1)
@@ -12005,7 +12549,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6da5cc2c-779c-44ec-b6ef-6eed5f0fdd4f")
+			(uuid "d37d69ca-0e22-458a-a0af-8340688dde6f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12016,7 +12560,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b45a3a4c-4edc-4382-b18e-fa5828aff86d")
+			(uuid "bd2bc11f-555f-4355-8688-6077af6e7165")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12184,13 +12728,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "d11dc0be-cda8-4f1c-925b-ea31c389110c")
-		(at -76.19 122 180)
+		(at -76.19 119 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R11"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "7e0e910e-d835-41e1-a2be-08aee36aba3c")
+			(uuid "607fbe5e-d007-43ae-a2eb-035f798d3d1d")
 			(effects
 				(font
 					(size 1 1)
@@ -12201,7 +12745,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "422d62b1-4de0-4a9c-a693-84814a438b08")
+			(uuid "86c16479-1956-45f9-b7e6-670363bd840a")
 			(effects
 				(font
 					(size 1 1)
@@ -12213,7 +12757,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "64c96bcf-e9ac-4235-95ed-d784f3bc17ac")
+			(uuid "6bbf3645-5a50-4a87-9242-65eff7ff0483")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12224,7 +12768,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8363d404-c2bf-493a-a344-1d14e7403f0b")
+			(uuid "e095dcce-64ac-4c74-9deb-7708115a21d7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12392,13 +12936,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "d8ef0561-d836-424d-811a-66bdcdcd8266")
-		(at -76.19 63 180)
+		(at -76.19 64 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R4"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "d5f9c973-25bb-4b1d-893a-2911cfc4783f")
+			(uuid "5da9ced1-ebc6-49cb-a27a-114873fea40c")
 			(effects
 				(font
 					(size 1 1)
@@ -12409,7 +12953,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "9f7afd6f-00b9-4a38-8c3a-e5c74a9bc986")
+			(uuid "6b681dbb-52f5-4a2c-a75a-bfdedc867f53")
 			(effects
 				(font
 					(size 1 1)
@@ -12421,7 +12965,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a03c1f3d-63f2-4f36-8534-fd3a0e3a08ba")
+			(uuid "dc5a99f2-8f90-483a-8b18-518a8feefc7e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12432,7 +12976,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e57db311-cebe-41f2-aab2-9e571981cdbe")
+			(uuid "6d378d2f-7600-457b-b1fa-2e012dab8f0c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12956,13 +13500,13 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "deb40e36-6d3f-4d79-ba61-09b164255a61")
-		(at -76.19 69 180)
+		(at -76.19 70 180)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R6"
 			(at 3.81 -2.37 0)
 			(layer "F.SilkS")
-			(uuid "3f6fb15e-c6f4-4f21-8a96-4f615799ea51")
+			(uuid "0b937c72-d2a0-48f8-99d1-bd1d81d21b82")
 			(effects
 				(font
 					(size 1 1)
@@ -12973,7 +13517,7 @@
 		(property "Value" "R_US"
 			(at 3.81 2.37 0)
 			(layer "F.Fab")
-			(uuid "96fb2fa5-8d4e-4402-9782-bd25202670c3")
+			(uuid "c78e79f1-bd46-4c28-8196-1cf6fa81e249")
 			(effects
 				(font
 					(size 1 1)
@@ -12985,7 +13529,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "42e7a149-e135-4430-92a2-62363e4c1da6")
+			(uuid "55204209-c1c6-4b94-8890-ce5a03f4b360")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12996,7 +13540,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "78065d65-2895-46e2-96ec-9bf8049402f2")
+			(uuid "109b8486-9c3c-4e24-8cdf-312149e867b7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13165,13 +13709,13 @@
 		(locked yes)
 		(layer "B.Cu")
 		(uuid "ff4f032d-1316-4437-a8fe-701e9609af79")
-		(at -86.2 145)
+		(at -86.2 141)
 		(descr "Headphones with microphone connector, 3.5mm, 4 pins (http://www.qingpu-electronics.com/en/products/WQP-PJ320D-72.html)")
 		(tags "3.5mm jack mic microphone phones headphones 4pins audio plug")
 		(property "Reference" "J1"
 			(at -8 6 180)
 			(layer "B.SilkS")
-			(uuid "b6112144-0a70-4ddd-b470-9133d7f1dd43")
+			(uuid "39a91736-c4ef-414a-ad50-6d578b51aa78")
 			(effects
 				(font
 					(size 1 1)
@@ -13183,7 +13727,7 @@
 		(property "Value" "Euro_Audio_Input"
 			(at 1.2 -1 180)
 			(layer "F.Fab")
-			(uuid "fb688fe3-2054-4b80-9313-6593a5500f21")
+			(uuid "90bde8ff-95ed-46f2-9d5d-970a786daac8")
 			(effects
 				(font
 					(size 1 1)
@@ -13196,7 +13740,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bc1acc74-3207-4916-a438-74c4f85b9028")
+			(uuid "8207dd4c-6dac-4d0c-ad6b-e4b255d0d3f5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13210,7 +13754,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a11a3c42-a522-4b21-8032-21f2a54a03b4")
+			(uuid "c9e4d1ed-ee28-4403-862c-40b227cb8805")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13409,6 +13953,18 @@
 			)
 		)
 	)
+	(gr_rect
+		(start -93 47)
+		(end -77 53)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(locked yes)
+		(layer "Dwgs.User")
+		(uuid "65c02708-2758-4465-a178-f51dd9ae6276")
+	)
 	(gr_line
 		(start -65.81 151)
 		(end -109.81 151)
@@ -13419,25 +13975,14 @@
 		(layer "Dwgs.User")
 		(uuid "b67a5faf-21d2-4163-a34f-9ac10e36f4e4")
 	)
-	(gr_line
-		(start 7 43)
-		(end -37 43)
-		(stroke
-			(width 0.1)
-			(type default)
-		)
-		(layer "Dwgs.User")
-		(uuid "1a70a1ff-751b-4853-9f36-d59d6d3c4581")
-	)
 	(gr_rect
 		(start -93 47)
-		(end -3 147)
+		(end -33 147)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
 		(fill no)
-		(locked yes)
 		(layer "Edge.Cuts")
 		(uuid "0899a3e5-012d-478a-b42f-d7adac6cd0c4")
 	)
