@@ -140,7 +140,7 @@ void encodeAudio() {
 }
 
 void decodeAudio() {
-	uint8_t algorithm = encodedDataReceived[0];
+	uint8_t algorithm = encodedAudioReceived[0];
 	if(algorithm == 0) {
 		for(int i=0; i<audioBlockSize; i++) {
 			decodedAudio[i] = ((float)encodedAudioReceived[i] / 127.5f) - 1.0f;
