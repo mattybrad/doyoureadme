@@ -2,6 +2,7 @@
 #include "daisysp.h"
 #include "algorithms/testalgo.h"
 #include "algorithms/testalgo2.h"
+#include "algorithms/testfreqsplit.h"
 
 using namespace daisy;
 using namespace daisysp;
@@ -18,8 +19,10 @@ uint8_t encodedData[maxSamplesPerBlock];
 DaisySeed hw;
 TestAlgo testAlgo(storedAudio, encodedData, decodedAudio);
 TestAlgo2 testAlgo2(storedAudio, encodedData, decodedAudio);
-Algorithm* algorithms[] = { &testAlgo, &testAlgo2 };
-uint currentAlgorithmIndex = 1;
+TestFreqSplit testFreqSplit(storedAudio, encodedData, decodedAudio);
+
+Algorithm* algorithms[] = { &testAlgo, &testAlgo2, &testFreqSplit };
+uint currentAlgorithmIndex = 0;
 uint numAlgorithms = sizeof(algorithms) / sizeof(algorithms[0]);
 Algorithm* currentAlgorithm = algorithms[currentAlgorithmIndex];
 
