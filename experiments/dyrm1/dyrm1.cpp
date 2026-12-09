@@ -1,6 +1,7 @@
 #include "daisy_seed.h"
 #include "daisysp.h"
 #include "algorithms/testalgo.h"
+#include "algorithms/testalgo2.h"
 
 using namespace daisy;
 using namespace daisysp;
@@ -16,7 +17,11 @@ uint8_t encodedData[maxSamplesPerBlock];
 
 DaisySeed hw;
 TestAlgo testAlgo(storedAudio, encodedData, decodedAudio);
-//Algorithm algorithms[] = { testAlgo };
+TestAlgo2 testAlgo2(storedAudio, encodedData, decodedAudio);
+Algorithm* algorithms[] = { &testAlgo, &testAlgo2 };
+uint currentAlgorithmIndex = 1;
+uint numAlgorithms = sizeof(algorithms) / sizeof(algorithms[0]);
+Algorithm* currentAlgorithm = algorithms[currentAlgorithmIndex];
 
 // function declarations
 void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size);
@@ -30,10 +35,21 @@ int main(void)
 	while(1) {}
 }
 
+// temp stuff
+uint numUpdates = 0;
+
 void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size)
 {
+	numUpdates++;
+	if(numUpdates % 1000 == 0)
+	{
+		// Switch to the next algorithm every 100 updates
+		currentAlgorithmIndex = (currentAlgorithmIndex + 1) % numAlgorithms;
+		currentAlgorithm = algorithms[currentAlgorithmIndex];
+	}
+
 	// start by decoding any audio received since last callback and supplying it to the output buffer (DAC)
-	testAlgo.decodeAudioBlock();
+	currentAlgorithm->decodeAudioBlock();
 	for (size_t i = 0; i < size; i++)
 	{
 		out[0][i] = decodedAudio[i];
@@ -46,7 +62,7 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 		storedAudio[i] = in[0][i];
 	}
 
-	testAlgo.doInitialEncoding();
+	currentAlgorithm->doInitialEncoding();
 
 	// now simulate data transmission by running the stored audio through the encoding algorithm one chunk at a time until receiving a "done" signal
 	//uint testDataFreq = 8000; // Hz, or bytes/second
@@ -55,7 +71,7 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 	// to start with, assume 1 byte per chunk
 	for(uint i=0; i<samplesPerBlock; i++)
 	{
-		testAlgo.encodeAudioChunk();
+		currentAlgorithm->encodeAudioChunk();
 	}
 	
 }
