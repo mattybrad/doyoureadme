@@ -44,7 +44,7 @@ class TestFreqSplit : public Algorithm
             for(int j = 0; j < 4; j++)
             {
                 _filters[j].Process(_sourceAudio[_bitsEncoded / 8]);
-                tally += static_cast<uint8_t>((_filters[j].Low() + 1.0f) * 127.5f) >> 6;
+                tally += static_cast<uint8_t>((_filters[j].Band() + 1.0f) * 127.5f) >> 6;
             }
             _encodedData[_bitsEncoded / 8] = tally;
             _bitsEncoded += _bitsPerChunk;

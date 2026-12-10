@@ -4,6 +4,7 @@
 #include "algorithms/testalgo2.h"
 #include "algorithms/testfreqsplit.h"
 #include "algorithms/progressivepcm.h"
+#include "algorithms/multiband.h"
 
 using namespace daisy;
 using namespace daisysp;
@@ -22,9 +23,11 @@ TestAlgo testAlgo(storedAudio, encodedData, decodedAudio);
 TestAlgo2 testAlgo2(storedAudio, encodedData, decodedAudio);
 TestFreqSplit testFreqSplit(storedAudio, encodedData, decodedAudio);
 ProgressivePCM progressivePCM(storedAudio, encodedData, decodedAudio);
+Multiband multiband(storedAudio, encodedData, decodedAudio);
 
-Algorithm* algorithms[] = { &testAlgo, &testAlgo2, &testFreqSplit, &progressivePCM };
-uint currentAlgorithmIndex = 3;
+
+Algorithm* algorithms[] = { &testAlgo, &testAlgo2, &testFreqSplit, &progressivePCM, &multiband };
+uint currentAlgorithmIndex = 4;
 uint numAlgorithms = sizeof(algorithms) / sizeof(algorithms[0]);
 Algorithm* currentAlgorithm = algorithms[currentAlgorithmIndex];
 
@@ -70,7 +73,7 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 	currentAlgorithm->doInitialEncoding();
 
 	// now simulate data transmission by running the stored audio through the encoding algorithm one chunk at a time until receiving a "done" signal
-	uint testDataFreq = 16000; // Hz, or bytes/second
+	uint testDataFreq = 8000; // Hz, or bytes/second
 	uint bytesPerWindow = (testDataFreq * samplesPerBlock) / hw.AudioSampleRate();
 
 	// to start with, assume 1 byte per chunk
