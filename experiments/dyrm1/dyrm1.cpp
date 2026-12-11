@@ -4,10 +4,12 @@
 #include "algorithms/testalgo2.h"
 #include "algorithms/testfreqsplit.h"
 #include "algorithms/progressivepcm.h"
+#include "algorithms/pcmfixedrate.h"
 #include "algorithms/multiband.h"
 
 using namespace daisy;
 using namespace daisysp;
+using namespace daisy::seed;
 
 // config
 const size_t maxSamplesPerBlock = 1024; // maximum number of samples per block
@@ -23,11 +25,12 @@ TestAlgo testAlgo(storedAudio, encodedData, decodedAudio);
 TestAlgo2 testAlgo2(storedAudio, encodedData, decodedAudio);
 TestFreqSplit testFreqSplit(storedAudio, encodedData, decodedAudio);
 ProgressivePCM progressivePCM(storedAudio, encodedData, decodedAudio);
+PCMFixedRate pcmFixedRate(storedAudio, encodedData, decodedAudio);
 Multiband multiband(storedAudio, encodedData, decodedAudio);
 
 
-Algorithm* algorithms[] = { &testAlgo, &testAlgo2, &testFreqSplit, &progressivePCM, &multiband };
-uint currentAlgorithmIndex = 4;
+Algorithm* algorithms[] = { &testAlgo, &testAlgo2, &testFreqSplit, &progressivePCM, &pcmFixedRate, &multiband };
+uint currentAlgorithmIndex = 3;
 uint numAlgorithms = sizeof(algorithms) / sizeof(algorithms[0]);
 Algorithm* currentAlgorithm = algorithms[currentAlgorithmIndex];
 
@@ -37,6 +40,10 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 int main(void)
 {
 	hw.Init();
+	AdcChannelConfig adcConfig;
+	adcConfig.InitSingle(A8);
+	hw.adc.Init(&adcConfig, 1);
+	hw.adc.Start();
 	hw.SetAudioBlockSize(samplesPerBlock);
 	hw.SetAudioSampleRate(SaiHandle::Config::SampleRate::SAI_48KHZ);
 	hw.StartAudio(AudioCallback);
@@ -73,7 +80,8 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 	currentAlgorithm->doInitialEncoding();
 
 	// now simulate data transmission by running the stored audio through the encoding algorithm one chunk at a time until receiving a "done" signal
-	uint testDataFreq = 8000; // Hz, or bytes/second
+	int potValue = hw.adc.Get(0);
+	uint testDataFreq = 500+potValue; // Hz, or bytes/second
 	uint bytesPerWindow = (testDataFreq * samplesPerBlock) / hw.AudioSampleRate();
 
 	// to start with, assume 1 byte per chunk

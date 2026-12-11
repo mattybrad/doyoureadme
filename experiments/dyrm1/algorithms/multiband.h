@@ -25,9 +25,9 @@ class Multiband : public Algorithm
             for(uint i = 0; i < _numBands; i++)
             {
                 _filters[i].Init(48000.0);
-                _filters[i].SetRes(0.5);
-                _filters[i].SetDrive(0.8);
-                _filters[i].SetFreq(200.0 * i);
+                _filters[i].SetRes(0.2);
+                _filters[i].SetDrive(3.0);
+                _filters[i].SetFreq(200.0 * i*i + 50.0);
             }
         }
         void doInitialEncoding() override
@@ -44,10 +44,11 @@ class Multiband : public Algorithm
         void decodeAudioBlock()
         {
             float lastValid = 0.0f;
+            uint tempBand = 2;
             for(uint i = 0; i < _samplesPerBlock; i++)
             {
                 if(_bytesEncoded[i]) {
-                    uint8_t tally = 0;
+                    uint16_t tally = 0;
                     for(uint j = 0; j < _numBands; j++) {
                         uint8_t bandValue = 0;
                         for(uint k = 0; k < 8; k++) {
@@ -56,9 +57,11 @@ class Multiband : public Algorithm
                             bool bitValue = bitRead(_encodedData[whichByte], whichBit);
                             bitWrite(bandValue, 7 - k, bitValue);
                         }
-                        tally += bandValue / _numBands;
+                        if(true || j==tempBand) {
+                            tally += bandValue;
+                        }
                     }
-                    lastValid = static_cast<float>(tally) / 255.0f;
+                    lastValid = static_cast<float>(tally) / (255.0f * _numBands);
                 }
                 _decodedAudio[i] = lastValid;
             }

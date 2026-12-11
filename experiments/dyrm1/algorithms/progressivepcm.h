@@ -2,7 +2,7 @@
 
 #include "algorithm.h"
 
-// Test algorithm simply bit crushes the source audio in chronological order
+// PCM, fixed at 8-bit, sample rate sacrificed
 
 class ProgressivePCM : public Algorithm
 {
