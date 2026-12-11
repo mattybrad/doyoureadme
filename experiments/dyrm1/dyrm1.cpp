@@ -40,9 +40,14 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 int main(void)
 {
 	hw.Init();
-	AdcChannelConfig adcConfig;
-	adcConfig.InitSingle(A8);
-	hw.adc.Init(&adcConfig, 1);
+	hw.StartLog();
+	const int numAnalog = 9;
+	AdcChannelConfig analogConfig[numAnalog];
+	for(int i = 0; i < numAnalog; i++)
+	{
+		analogConfig[i].InitSingle(hw.GetPin(15 + i));
+	}
+	hw.adc.Init(analogConfig, numAnalog);
 	hw.adc.Start();
 	hw.SetAudioBlockSize(samplesPerBlock);
 	hw.SetAudioSampleRate(SaiHandle::Config::SampleRate::SAI_48KHZ);
@@ -52,9 +57,17 @@ int main(void)
 
 // temp stuff
 uint numUpdates = 0;
+uint32_t lastTick = 0;
+uint32_t lastFewTicks[10];
+uint lastFewTickIndex = 0;
 
 void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size)
 {
+	uint32_t this_tick = System::GetTick();
+	lastFewTicks[lastFewTickIndex] = this_tick - lastTick;
+	lastTick = this_tick;
+	lastFewTickIndex = (lastFewTickIndex + 1) % 10;
+	hw.PrintLine("x: %u", lastFewTicks[(lastFewTickIndex + 9) % 10]); // print so that variables are not optimised away
 	/*numUpdates++;
 	if(numUpdates % 1000 == 0)
 	{
@@ -80,7 +93,7 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 	currentAlgorithm->doInitialEncoding();
 
 	// now simulate data transmission by running the stored audio through the encoding algorithm one chunk at a time until receiving a "done" signal
-	int potValue = hw.adc.Get(0);
+	int potValue = hw.adc.Get(8);
 	uint testDataFreq = 500+potValue; // Hz, or bytes/second
 	uint bytesPerWindow = (testDataFreq * samplesPerBlock) / hw.AudioSampleRate();
 
